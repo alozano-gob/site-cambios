@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Casa Layún. Hotel ubicado en el corazón del Centro Histórico de Orizaba, con alberca y habitaciones diseñadas para tu máximo confort.">
+    <title>Casa Layún Hotel - El descanso que acompaña tu viaje</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" type="image/x-icon" href="assets/img/icono.png">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+
+    <!-- Punto de montaje de secciones -->
+    <div id="app">
+        <!-- El loader muestra algo mientras las secciones cargan -->
+        <div id="page-loader">
+            <div class="loader-logo">
+                <img src="assets/img/logo.svg" alt="Casa Layún" width="120">
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal container (global, fuera del flujo de secciones) -->
+    <div id="modal-overlay" class="modal-overlay" role="dialog" aria-modal="true" aria-hidden="true">
+        <div class="modal-container">
+            <button class="modal-close" aria-label="Cerrar modal">&times;</button>
+            <div class="modal-content"></div>
+        </div>
+    </div>
+
+    <!-- Cargador de módulos — debe ir antes de los scripts de la app -->
+    <script src="assets/js/loader.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/modals.js"></script>
+
+</body>
+</html>

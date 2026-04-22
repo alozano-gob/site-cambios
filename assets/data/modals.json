@@ -1,0 +1,289 @@
+{
+  "ambiente": {
+    "id": "ambiente",
+    "title": "Ambiente tranquilo y acogedor",
+    "description": "Un refugio donde el silencio y la calma son protagonistas. Casa Layún te ofrece un espacio ideal para desconectar del bullicio y reconectar contigo mismo.",
+    "type": "gallery",
+    "media": [
+      {
+        "src": "assets/img/razones/ambiente-1.jpg",
+        "alt": "Ambiente tranquilo en Casa Layún"
+      },
+      {
+        "src": "assets/img/razones/ambiente-2.jpg",
+        "alt": "Espacio acogedor"
+      },
+      {
+        "src": "assets/img/razones/ambiente-3.jpg",
+        "alt": "Zonas comunes tranquilas"
+      },
+      {
+        "src": "assets/img/razones/ambiente-4.jpg",
+        "alt": "Pasillos del hotel"
+      }
+    ]
+  },
+  "alberca": {
+    "id": "alberca",
+    "title": "Alberca central para relajarte",
+    "description": "El corazón de Casa Layún. Nuestra alberca central es el lugar perfecto para nadar, relajarte y disfrutar del clima de Orizaba.",
+    "type": "gallery",
+    "media": [
+      {
+        "src": "assets/img/razones/alberca.jpg",
+        "alt": "Alberca central de Casa Layún"
+      },
+      {
+        "src": "assets/img/razones/alberca-2.jpg",
+        "alt": "Vista panorámica de la alberca"
+      },
+      {
+        "src": "assets/img/razones/alberca-3.jpg",
+        "alt": "Área de descanso junto a la alberca"
+      },
+      {
+        "src": "assets/img/razones/alberca-4.jpg",
+        "alt": "Alberca iluminada por la noche"
+      },
+      {
+        "src": "assets/img/razones/alberca-5.jpg",
+        "alt": "Camastros alrededor de la alberca"
+      }
+    ]
+  },
+  "habitaciones-galeria": {
+    "id": "habitaciones-galeria",
+    "title": "Habitaciones cómodas y funcionales",
+    "description": "Espacios diseñados pensando en tu descanso real. Cada habitación cuenta con todo lo necesario para que te sientas como en casa.",
+    "type": "gallery",
+    "media": [
+      {
+        "src": "assets/img/razones/habitacion.jpg",
+        "alt": "Habitación cómoda"
+      },
+      {
+        "src": "assets/img/habitaciones/sencilla.jpg",
+        "alt": "Habitación Sencilla"
+      },
+      {
+        "src": "assets/img/habitaciones/familiar.jpg",
+        "alt": "Habitación Familiar"
+      },
+      {
+        "src": "assets/img/habitaciones/suite.jpg",
+        "alt": "Suite Premium"
+      },
+      {
+        "src": "assets/img/habitaciones/detalle-1.jpg",
+        "alt": "Detalle de habitación"
+      },
+      {
+        "src": "assets/img/habitaciones/detalle-2.jpg",
+        "alt": "Baño de habitación"
+      }
+    ]
+  },
+  "hab-sencilla": {
+    "id": "hab-sencilla",
+    "type": "room",
+    "title": "Sencilla",
+    "subtitle": "Hasta 2 huéspedes",
+    "description": "Habitación ideal para viajeros individuales o parejas. Cama matrimonial, baño privado, WiFi y aire acondicionado.",
+    "priceBase": 850,
+    "maxGuests": 2,
+    "amenidades": [
+      "WiFi",
+      "Aire Acondicionado",
+      "TV",
+      "Baño Privado",
+      "Amenidades de Baño"
+    ],
+    "policies": [
+      {
+        "icon": "⏰",
+        "text": "Check-in: A partir de las 3:00 PM"
+      },
+      {
+        "icon": "⏰",
+        "text": "Check-out: Antes de las 12:00 PM"
+      },
+      {
+        "icon": "⊘",
+        "text": "Cancelacion: Gratuita hasta 48 horas antes del check-in"
+      }
+    ],
+    "media": [
+      {
+        "src": "assets/img/habitaciones/sencilla.jpg",
+        "alt": "Habitación Sencilla - Vista general"
+      },
+      {
+        "src": "assets/img/habitaciones/sencilla-2.jpg",
+        "alt": "Habitación Sencilla - Cama"
+      },
+      {
+        "src": "assets/img/habitaciones/sencilla-3.jpg",
+        "alt": "Baño de Habitación Sencilla"
+      }
+    ]
+  },
+  "hab-familiar": {
+    "id": "hab-familiar",
+    "type": "room",
+    "title": "Familiar",
+    "subtitle": "Hasta 4 huéspedes",
+    "description": "Perfecta habitación con dos camas con king/doble size. Incluye WiFi, aire acondicionado, TV y amenidades de baño completas.",
+    "priceBase": 1200,
+    "maxGuests": 4,
+    "amenidades": [
+      "WiFi",
+      "Aire Acondicionado",
+      "TV",
+      "Baño Privado",
+      "Dos Camas",
+      "Closet Amplio"
+    ],
+    "policies": [
+      {
+        "icon": "⏰",
+        "text": "Check-in: A partir de las 3:00 PM"
+      },
+      {
+        "icon": "⏰",
+        "text": "Check-out: Antes de las 12:00 PM"
+      },
+      {
+        "icon": "⊘",
+        "text": "Cancelacion: Gratuita hasta 48 horas antes del check-in"
+      }
+    ],
+    "media": [
+      {
+        "src": "assets/img/habitaciones/familiar.jpg",
+        "alt": "Habitación Familiar - Vista general"
+      },
+      {
+        "src": "assets/img/habitaciones/familiar-2.jpg",
+        "alt": "Habitación Familiar - Camas"
+      },
+      {
+        "src": "assets/img/habitaciones/familiar-3.jpg",
+        "alt": "Baño de Habitación Familiar"
+      },
+      {
+        "src": "assets/img/habitaciones/familiar-4.jpg",
+        "alt": "Área de estar"
+      }
+    ]
+  },
+  "hab-suite": {
+    "id": "hab-suite",
+    "type": "room",
+    "title": "Suite",
+    "subtitle": "Hasta 3 huéspedes",
+    "description": "La habitación premium de Casa Layún. Suite con sala de estar, cama king, jacuzzi y vista privilegiada al jardín histórico.",
+    "priceBase": 1800,
+    "maxGuests": 3,
+    "amenidades": [
+      "WiFi",
+      "Aire Acondicionado",
+      "TV",
+      "Baño Privado",
+      "Sala de Estar",
+      "Mini Bar",
+      "Baño Planta"
+    ],
+    "policies": [
+      {
+        "icon": "⏰",
+        "text": "Check-in: A partir de las 3:00 PM"
+      },
+      {
+        "icon": "⏰",
+        "text": "Check-out: Antes de las 12:00 PM"
+      },
+      {
+        "icon": "⊘",
+        "text": "Cancelacion: Gratuita hasta 48 horas antes del check-in"
+      }
+    ],
+    "media": [
+      {
+        "src": "assets/img/habitaciones/suite.jpg",
+        "alt": "Suite - Habitación principal"
+      },
+      {
+        "src": "assets/img/habitaciones/suite-2.jpg",
+        "alt": "Suite - Sala de estar"
+      },
+      {
+        "src": "assets/img/habitaciones/suite-3.jpg",
+        "alt": "Suite - Baño premium"
+      },
+      {
+        "src": "assets/img/habitaciones/suite-4.jpg",
+        "alt": "Suite - Vista 4"
+      },
+      {
+        "src": "assets/img/habitaciones/suite-5.jpg",
+        "alt": "Suite - Detalles de lujo"
+      }
+    ]
+  },
+  "ubicacion": {
+    "id": "ubicacion",
+    "type": "gallery",
+    "title": "Ubicación estratégica en el Centro Histórico",
+    "description": "A pasos del centro histórico de Orizaba, Casa Layún te conecta con todo lo que la ciudad tiene para ofrecer.",
+    "media": [
+      {
+        "src": "assets/img/nosotros/edificio.jpg",
+        "alt": "Fachada Casa Layún"
+      },
+      {
+        "src": "assets/img/razones/ambiente-1.jpg",
+        "alt": "Entorno del hotel"
+      }
+    ]
+  },
+  "atencion": {
+    "id": "atencion",
+    "type": "gallery",
+    "title": "Atención personalizada",
+    "description": "Nuestro equipo está dedicado a hacer tu estancia única. Te atendemos como nos gusta ser atendidos.",
+    "media": [
+      {
+        "src": "assets/img/razones/atencion.jpg",
+        "alt": "Atención personalizada"
+      },
+      {
+        "src": "assets/img/razones/ambiente-2.jpg",
+        "alt": "Servicio al huésped"
+      },
+      {
+        "src": "assets/img/razones/ambiente-3.jpg",
+        "alt": "Comodidad garantizada"
+      }
+    ]
+  },
+  "estancia": {
+    "id": "estancia",
+    "type": "gallery",
+    "title": "Estancia segura",
+    "description": "Para que solo te enfoques en disfrutar tu viaje. Tu seguridad y tranquilidad son nuestra prioridad.",
+    "media": [
+      {
+        "src": "assets/img/razones/alberca-3.jpg",
+        "alt": "Estancia segura"
+      },
+      {
+        "src": "assets/img/razones/alberca-4.jpg",
+        "alt": "Área segura"
+      },
+      {
+        "src": "assets/img/razones/ambiente-4.jpg",
+        "alt": "Tranquilidad total"
+      }
+    ]
+  }
+}

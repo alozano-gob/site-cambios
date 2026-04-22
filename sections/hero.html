@@ -1,0 +1,42 @@
+<section class="hero" id="hero">
+    <div class="hero-background animated-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <div class="hero-logo">
+            <img src="assets/img/logo.svg" class="hero-logo-img" alt="Casa Layún">
+        </div>
+        <h1 class="hero-title" data-i18n="hero.title">
+            Queremos abrazar tu sueño y brindarte<br>
+            el descanso reparador que necesitas<br>
+            para continuar tus aventuras.
+        </h1>
+        <a href="#habitaciones" class="btn-primary" data-i18n="hero.cta">CONOCE NUESTRAS HABITACIONES</a>
+    </div>
+</section>
+
+<!-- Buscador FUERA del hero para evitar overflow:hidden -->
+<div class="hero-search-wrapper">
+    <div class="hero-search-bar">
+        <div class="search-field">
+            <label data-i18n="search.arrival">LLEGADA</label>
+            <input type="date" id="hero-llegada" class="search-input">
+        </div>
+        <div class="search-divider"></div>
+        <div class="search-field">
+            <label data-i18n="search.departure">SALIDA</label>
+            <input type="date" id="hero-salida" class="search-input">
+        </div>
+        <div class="search-divider"></div>
+        <div class="search-field">
+            <label data-i18n="search.guests">HUÉSPEDES</label>
+            <select id="hero-huespedes" class="search-input">
+                <option value="1">1 Huésped</option>
+                <option value="2" selected>2 Huéspedes</option>
+                <option value="3">3 Huéspedes</option>
+                <option value="4">4 Huéspedes</option>
+                <option value="5">5 Huéspedes</option>
+            </select>
+        </div>
+        <button class="search-btn" id="hero-buscar" data-i18n="search.button">BUSCAR</button>
+    </div>
+</div>
